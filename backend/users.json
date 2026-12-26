@@ -1,0 +1,78 @@
+[
+  {
+    "email": "student@gbu.ac.in",
+    "password": "gbu123",
+    "name": "Aarav Sharma",
+    "initials": "AS",
+    "role": "Student",
+    "hostelGender": "Boys"
+  },
+  {
+    "email": "girlstudent@gbu.ac.in",
+    "password": "gbu123",
+    "name": "Ananya Verma",
+    "initials": "AV",
+    "role": "Student",
+    "hostelGender": "Girls"
+  },
+  {
+    "email": "faculty@gbu.ac.in",
+    "password": "gbu123",
+    "name": "Faculty Member",
+    "initials": "MS",
+    "role": "Faculty"
+  },
+  {
+    "email": "warden@gbu.ac.in",
+    "password": "gbu123",
+    "name": "Chief Warden",
+    "initials": "CW",
+    "role": "Chief Warden"
+  },
+  {
+    "email": "director@gbu.ac.in",
+    "password": "gbu123",
+    "name": "Director of Works",
+    "initials": "DW",
+    "role": "Director of Works"
+  },
+  {
+    "email": "je.civil@gbu.ac.in",
+    "password": "gbu123",
+    "name": "JE – Civil",
+    "initials": "JC",
+    "role": "JE",
+    "department": "Civil"
+  },
+  {
+    "email": "je.electrical@gbu.ac.in",
+    "password": "gbu123",
+    "name": "JE – Electrical",
+    "initials": "JE",
+    "role": "JE",
+    "department": "Electrical"
+  },
+  {
+    "email": "je.horti@gbu.ac.in",
+    "password": "gbu123",
+    "name": "JE – Horticulture",
+    "initials": "JH",
+    "role": "JE",
+    "department": "Horticulture"
+  },
+  {
+    "email": "je.water@gbu.ac.in",
+    "password": "gbu123",
+    "name": "JE – Water/Sanitation",
+    "initials": "JW",
+    "role": "JE",
+    "department": "Water/Sanitation"
+  },
+  {
+    "email": "admin@gbu.ac.in",
+    "password": "gbu123",
+    "name": "Administrator",
+    "initials": "SA",
+    "role": "Administrator"
+  }
+]

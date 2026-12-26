@@ -1,0 +1,110 @@
+[
+  {
+    "id": "GBU-1248",
+    "title": "corridoor light is not working",
+    "category": "Electrical",
+    "area": "Boys Hostel",
+    "location": "sant Ravi das",
+    "priority": "Medium",
+    "status": "Resolved",
+    "date": "26 Dec 2026, 12:04 pm",
+    "by": "Aarav Sharma",
+    "byEmail": "student@gbu.ac.in",
+    "description": "it is dark at night so we can't see area properly ",
+    "history": [
+      {
+        "at": "26 Dec 2026, 12:04 pm",
+        "by": "Aarav Sharma",
+        "action": "Complaint submitted."
+      },
+      {
+        "at": "26 Dec 2026, 12:07 pm",
+        "by": "Chief Warden",
+        "action": "Reviewed by Chief Warden. "
+      },
+      {
+        "at": "26 Dec 2026, 12:10 pm",
+        "by": "Chief Warden",
+        "action": "Forwarded to Director of Works in batch FW-2026-12-26-89."
+      },
+      {
+        "at": "26 Dec 2026, 12:15 pm",
+        "by": "Director of Works",
+        "action": "Approved and assigned to JE \u2013 Electrical (Electrical)."
+      },
+      {
+        "at": "26 Dec 2026, 12:27 pm",
+        "by": "JE \u2013 Electrical",
+        "action": "Vendor/technician coordination and work schedule recorded."
+      },
+      {
+        "at": "26 Dec 2026, 12:27 pm",
+        "by": "JE \u2013 Electrical",
+        "action": "JE started the work timer."
+      },
+      {
+        "at": "26 Dec 2026, 12:31 pm",
+        "by": "JE \u2013 Electrical",
+        "action": "JE verified the technician update and marked work completed."
+      },
+      {
+        "at": "26 Dec 2026, 12:32 pm",
+        "by": "Aarav Sharma",
+        "action": "Complainant confirmed that the issue is resolved."
+      }
+    ],
+    "reviewed": true,
+    "forwardBatch": "FW-2026-12-26-89",
+    "department": "Electrical",
+    "assignedTo": "JE \u2013 Electrical",
+    "vendor": "Sharad Kaur",
+    "technician": "Rahul",
+    "scheduledAt": "2026-12-27T09:30",
+    "deadline": "2026-12-29T17:00",
+    "progress": "",
+    "timerStartedAt": "2026-12-26T06:57:27.428Z",
+    "completionNote": "Work reported complete by technician and verified by JE."
+  },
+  {
+    "id": "GBU-1042",
+    "title": "Water cooler not working ",
+    "category": "Water supply",
+    "area": "Boys Hostel",
+    "location": "Boys Hostel \u00b7 Block C \u00b7 Ground Floor",
+    "priority": "High",
+    "status": "Assigned",
+    "date": "25 Dec 2026",
+    "by": "Aarav Sharma",
+    "byEmail": "student@gbu.ac.in",
+    "description": "The shared water cooler is not cooling water.",
+    "department": "Water/Sanitation",
+    "assignedTo": "JE \u2013 Water/Sanitation",
+    "history": [
+      {
+        "at": "25 Dec 2026, 06:00",
+        "by": "JE \u2013 Water/Sanitation",
+        "action": "Timer started. Expected completion: 26 Dec 2026, 6:00 PM."
+      },
+      {
+        "at": "26 Dec 2026, 03:11 am",
+        "by": "Chief Warden",
+        "action": "Complaint details were edited by an authorised reviewer."
+      },
+      {
+        "at": "26 Dec 2026, 10:53 am",
+        "by": "Chief Warden",
+        "action": "Complaint details were edited by an authorised reviewer."
+      },
+      {
+        "at": "26 Dec 2026, 11:57 am",
+        "by": "Chief Warden",
+        "action": "Complaint details were edited by an authorised reviewer."
+      },
+      {
+        "at": "26 Dec 2026, 11:59 am",
+        "by": "Director of Works",
+        "action": "Approved and assigned to JE \u2013 Water/Sanitation (Water/Sanitation)."
+      }
+    ]
+  }
+]

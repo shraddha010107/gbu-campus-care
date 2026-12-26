@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1d99c"/><stop offset="1" stop-color="#c59a54"/></linearGradient></defs>
+  <circle cx="60" cy="60" r="55" fill="#101d36" stroke="url(#g)" stroke-width="3"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="#f1d99c" stroke-opacity=".55"/>
+  <path d="M60 26c-8 12-18 18-18 30 0 8 7 14 18 14s18-6 18-14c0-12-10-18-18-30Z" fill="url(#g)"/>
+  <path d="M60 48c-18 0-28 10-28 20 10 0 20-4 28-14 8 10 18 14 28 14 0-10-10-20-28-20Z" fill="#f6e8c7"/>
+  <path d="M38 82h44M44 89h32" stroke="#f1d99c" stroke-width="3" stroke-linecap="round"/>
+  <text x="60" y="106" font-size="8" text-anchor="middle" fill="#f6e8c7" font-family="Arial" letter-spacing="1">GBU CARE</text>
+</svg>
